@@ -1,0 +1,18 @@
+# Maven
+/target/
+
+# Banco SQLite local (o banco é criado automaticamente ao executar)
+/database/*.db
+/database/*.db-shm
+/database/*.db-wal
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
